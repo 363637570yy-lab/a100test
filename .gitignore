@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+a100-verify-reports/
+.DS_Store
